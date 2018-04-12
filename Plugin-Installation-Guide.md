@@ -4,7 +4,6 @@
 * MapR Monitoring (Spyglass Initiative)
 * Java 1.8 or higher
 * Gradle
-* InfluxDb (1.5)
 * Telegraf
 
 ### MapR Converged Data Platform 6.0
@@ -24,11 +23,6 @@ And output must be
 tr--------   - mapr mapr          3 2018-04-02 10:26 /var/mapr/mapr.monitoring/streams/0
 tr--------   - mapr mapr          3 2018-04-02 10:26 /var/mapr/mapr.monitoring/streams/1
 ```
-
-### Influx DB
-
-Here you can find the influx DB [installation guide](https://docs.influxdata.com/influxdb/v1.5/introduction/installation/). For telegraf you need influx v1.5.
-
 ### Telegraf
 
 Here you can find how to [install telegraf](https://github.com/influxdata/telegraf#installation).
