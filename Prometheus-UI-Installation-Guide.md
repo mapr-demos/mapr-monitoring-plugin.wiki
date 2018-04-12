@@ -1,5 +1,6 @@
 ## Prerequisites
 
+* Previously installed [ monitoring plugin](https://github.com/mapr-demos/mapr-monitoring-plugin/wiki/Plugin-Installation-Guide)
 * Telegraf
 * Prometheus
 
