@@ -26,7 +26,9 @@ tr--------   - mapr mapr          3 2018-04-02 10:26 /var/mapr/mapr.monitoring/s
 ### Telegraf
 
 Here you can find how to [install telegraf](https://github.com/influxdata/telegraf#installation).
-After installation, you should create telegraf.conf and you can do this by executing this command.
+After installation, you should create telegraf.conf with preferred [output plugins](https://github.com/influxdata/telegraf/tree/master/plugins/outputs). For example, we will use influxdb plugin. It will write all input metrics to the influxdb. You can add few plugins simultaneously. 
+
+More information about telegraf configuration you can find [here](https://github.com/influxdata/telegraf/blob/master/docs/CONFIGURATION.md)
 ```
 $ telegraf --input-filter http_listener --output-filter influxdb config >> telegraf.conf
 ```
