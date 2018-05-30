@@ -1,17 +1,10 @@
 
-## Project Overview
+# MapR Spyglass plugin for Telegraf
 
-MapR Spyglass capture all cluster metrics and push them into MapR Streams topics.
+This plugin consumes MapR Spyglass metrics from MapR-Streams and publish them to Telegraf using REST.
 
-The goal of this project is to:
 
-* write a plugin (consumer) that read the metrics
-* publish them to 3rd party monitoring/monitoring tools like:
-   * New Relic
-   * Datadog
-   * AppDynamics
-   * ...
-
-Note: if possible we should not use a connector for each target, and use a proxy that is simple to install/use. (for example telegraf - https://github.com/influxdata/telegraf _
-
-* Create a documentation that explain in detail how it is done.
+* [Installation](https://github.com/mapr-demos/mapr-monitoring-plugin/wiki/Plugin-Installation-Guide)
+* [Datadog Integration](https://github.com/mapr-demos/mapr-monitoring-plugin/wiki/Datadog-UI-Installation-Guide)
+* [Promotheus Integration](https://github.com/mapr-demos/mapr-monitoring-plugin/wiki/Prometheus-UI-Installation-Guide)
+* [Grafana Integration](https://github.com/mapr-demos/mapr-monitoring-plugin/wiki/Grafana-UI-Installation-Guide)
